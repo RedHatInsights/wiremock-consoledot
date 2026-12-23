@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/ubi:1797496186 AS build
+FROM registry.access.redhat.com/ubi9/ubi:1798025760 AS build
 
 USER 0
 
